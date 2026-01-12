@@ -1,0 +1,44 @@
+{
+	id: 'twitter-light-theme-v1',
+	name: 'Twitter Light',
+	author: '@DreamSquare',
+	desc: 'Classic Twitter Light Mode',
+	base: 'light',
+	props: {
+		accent: '#1DA1F2',
+		bg: '#ffffff',
+		fg: '#0f1419',
+		fgHighlighted: '#1DA1F2',
+		panel: '#ffffff',
+		navBg: '#ffffff',
+		navFg: '#0f1419',
+		navHoverFg: '#1DA1F2',
+		navActive: '#1DA1F2',
+		navIndicator: '#1DA1F2',
+		link: '#1DA1F2',
+		hashtag: '#1DA1F2',
+		renote: '#00ba7c',
+		cwBg: '#F7F9F9',
+		cwFg: '#536471',
+		cwHoverBg: '#eff3f4',
+		badge: '#1DA1F2',
+		divider: '#eff3f4',
+		header: 'rgba(255, 255, 255, 0.85)',
+		highlight: '#e8f5fd',
+		driveFolderBg: '#F7F9F9',
+		
+		// Button Styles
+		buttonBg: '#1DA1F2',
+		buttonFg: '#ffffff',
+		buttonHoverBg: ':darken<5<@accent',
+		
+		// Input Fields
+		inputBg: '#eff3f4',
+		inputFg: '#0f1419',
+		inputBorder: '#eff3f4',
+		
+		// Code blocks
+		codeBg: '#F7F9F9',
+		codeFg: '#536471',
+	},
+}
