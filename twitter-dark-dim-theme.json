@@ -1,0 +1,44 @@
+{
+	id: 'twitter-dark-dim-v1',
+	name: 'Twitter Dark (Dim)',
+	author: '@DreamSquare',
+	desc: 'Twitter Dim/Lights Out Mode',
+	base: 'dark',
+	props: {
+		accent: '#1DA1F2',
+		bg: '#15202b',
+		fg: '#f7f9f9',
+		fgHighlighted: '#1DA1F2',
+		panel: '#15202b',
+		navBg: '#15202b',
+		navFg: '#f7f9f9',
+		navHoverFg: '#1DA1F2',
+		navActive: '#1DA1F2',
+		navIndicator: '#1DA1F2',
+		link: '#1DA1F2',
+		hashtag: '#1DA1F2',
+		renote: '#00ba7c',
+		cwBg: '#192734',
+		cwFg: '#8899ac',
+		cwHoverBg: '#22303c',
+		badge: '#1DA1F2',
+		divider: '#38444d',
+		header: 'rgba(21, 32, 43, 0.9)',
+		highlight: '#192734',
+		driveFolderBg: '#192734',
+		
+		// Button Styles
+		buttonBg: '#1DA1F2',
+		buttonFg: '#ffffff',
+		buttonHoverBg: ':lighten<5<@accent',
+		
+		// Input Fields
+		inputBg: '#253341',
+		inputFg: '#f7f9f9',
+		inputBorder: '#38444d',
+
+		// Code blocks
+		codeBg: '#192734',
+		codeFg: '#8899ac',
+	},
+}
