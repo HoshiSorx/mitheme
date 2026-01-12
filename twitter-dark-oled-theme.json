@@ -1,0 +1,47 @@
+{
+	id: 'twitter-dark-oled-v1',
+	name: 'Twitter True Black',
+	author: '@DreamSquare',
+	desc: 'Twitter Lights Out (OLED) Mode',
+	base: 'dark',
+	props: {
+		accent: '#1D9BF0',
+		bg: '#000000',
+		fg: '#e7e9ea',
+		fgHighlighted: '#1D9BF0',
+		panel: '#000000',
+		navBg: '#000000',
+		navFg: '#e7e9ea',
+		navHoverFg: '#1D9BF0',
+		navActive: '#1D9BF0',
+		navIndicator: '#1D9BF0',
+		link: '#1D9BF0',
+		hashtag: '#1D9BF0',
+		renote: '#00ba7c',
+		cwBg: '#202327',
+		cwFg: '#71767b',
+		cwHoverBg: '#2f3336',
+		badge: '#1D9BF0',
+		divider: '#2f3336',
+		header: 'rgba(0, 0, 0, 0.75)',
+		highlight: '#202327',
+		driveFolderBg: '#16181c',
+		
+		// Button Styles
+		buttonBg: '#1D9BF0',
+		buttonFg: '#ffffff',
+		buttonHoverBg: ':lighten<5<@accent',
+		
+		// Input Fields
+		inputBg: '#202327',
+		inputFg: '#e7e9ea',
+		inputBorder: '#333639',
+
+		// Code blocks
+		codeBg: '#16181c',
+		codeFg: '#71767b',
+		
+		// Popup/Menu Shadows (Important for True Black)
+		shadow: 'rgba(255, 255, 255, 0.15)',
+	},
+}
